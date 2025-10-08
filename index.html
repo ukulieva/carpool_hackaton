@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>RideShare App</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <h1><i class="fas fa-car-side"></i> RideShare App</h1>
+
+    <div class="container">
+        <section class="block">
+            <h2><i class="fas fa-user-tie"></i> Driver</h2>
+            <input type="text" placeholder="Name" id="driverName">
+            <input type="text" placeholder="Car Model" id="carModel">
+            <input type="text" placeholder="Phone" id="driverPhone">
+            <input type="number" placeholder="Seats" id="driverSeats">
+            <button onclick="addDriver()">Add Driver</button>
+        </section>
+
+        <section class="block">
+            <h2><i class="fas fa-user"></i> Passenger</h2>
+            <input type="text" placeholder="Name" id="passengerName">
+            <input type="text" placeholder="Phone" id="passengerPhone">
+            <button onclick="addPassenger()">Add Passenger</button>
+        </section>
+
+        <section class="block">
+            <h2><i class="fas fa-route"></i> Trip</h2>
+            <input type="number" placeholder="Driver ID" id="tripDriverId">
+            <input type="text" placeholder="Departure Time" id="departureTime">
+            <input type="text" placeholder="Destination" id="destination">
+            <input type="date" placeholder="Date" id="tripDate">
+            <button onclick="addTrip()">Create Trip</button>
+
+            <h3>Join Trip</h3>
+            <input type="number" placeholder="Trip ID" id="joinTripId">
+            <input type="number" placeholder="Passenger ID" id="joinPassengerId">
+            <button onclick="joinTrip()">Join</button>
+
+            <h3>Trip History</h3>
+            <button onclick="getTripHistory()">Load History</button>
+            <pre id="tripHistory"></pre>
+        </section>
+    </div>
+</body>
+</html>
